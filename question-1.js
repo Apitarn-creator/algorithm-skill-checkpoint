@@ -1,5 +1,10 @@
 function findStudentById(students, id) {
-  // Your code here
+  for(let i = 0; i < students.length; i++) {  
+    if(students[i].id === id) {
+      return students[i];
+    }
+  }
+  return null;
 }
 
 // Test case
@@ -12,4 +17,5 @@ const students = [
 ];
 
 console.log(findStudentById(students, 302)); // Output: { id: 302, name: "Emily Carter" }
-console.log(findStudentById(students, 4)); // Output: null
+console.log(findStudentById(students, 4));
+console.log(findStudentById(students, 501)); // Output: null
